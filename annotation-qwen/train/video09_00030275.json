@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 69,
+        "width": 243,
+        "x": 68,
+        "y": 89
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 153,
+        "y": 138
+      }
+    },
+    {
+      "bbox": {
+        "height": 158,
+        "width": 354,
+        "x": 364,
+        "y": 130
+      },
+      "label": "suture passer",
+      "tip": {
+        "x": 411,
+        "y": 254
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video09_00030275.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

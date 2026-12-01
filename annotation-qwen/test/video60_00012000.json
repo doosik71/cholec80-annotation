@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 144,
+        "width": 280,
+        "x": 60,
+        "y": 262
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 205,
+        "y": 282
+      }
+    },
+    {
+      "bbox": {
+        "height": 136,
+        "width": 200,
+        "x": 352,
+        "y": 45
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 425,
+        "y": 100
+      }
+    },
+    {
+      "bbox": {
+        "height": 273,
+        "width": 296,
+        "x": 352,
+        "y": 157
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 425,
+        "y": 196
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video60_00012000.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

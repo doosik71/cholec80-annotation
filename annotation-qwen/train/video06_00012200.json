@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 54,
+        "width": 108,
+        "x": 63,
+        "y": 304
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 125,
+        "y": 336
+      }
+    },
+    {
+      "bbox": {
+        "height": 173,
+        "width": 264,
+        "x": 227,
+        "y": 35
+      },
+      "label": "hook/electrocautery",
+      "tip": {
+        "x": 258,
+        "y": 192
+      }
+    },
+    {
+      "bbox": {
+        "height": 91,
+        "width": 132,
+        "x": 227,
+        "y": 352
+      },
+      "label": "bipolar forceps",
+      "tip": {
+        "x": 280,
+        "y": 420
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video06_00012200.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

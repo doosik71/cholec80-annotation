@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 79,
+        "width": 122,
+        "x": 41,
+        "y": 83
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 79,
+        "y": 136
+      }
+    },
+    {
+      "bbox": {
+        "height": 151,
+        "width": 379,
+        "x": 82,
+        "y": 28
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 347,
+        "y": 100
+      }
+    },
+    {
+      "bbox": {
+        "height": 214,
+        "width": 224,
+        "x": 472,
+        "y": 224
+      },
+      "label": "irrigator",
+      "tip": {
+        "x": 626,
+        "y": 354
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video57_00026875.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 224,
+        "width": 304,
+        "x": 152,
+        "y": 27
+      },
+      "label": "bipolar forceps",
+      "tip": {
+        "x": 405,
+        "y": 210
+      }
+    },
+    {
+      "bbox": {
+        "height": 170,
+        "width": 162,
+        "x": 552,
+        "y": 94
+      },
+      "label": "hook/electrocautery",
+      "tip": {
+        "x": 677,
+        "y": 192
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video18_00045600.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 50,
+        "width": 82,
+        "x": 124,
+        "y": 128
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 193,
+        "y": 166
+      }
+    },
+    {
+      "bbox": {
+        "height": 133,
+        "width": 259,
+        "x": 236,
+        "y": 213
+      },
+      "label": "specimen bag",
+      "tip": {
+        "x": 462,
+        "y": 239
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video08_00033825.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 142,
+        "width": 359,
+        "x": 111,
+        "y": 168
+      },
+      "label": "bipolar forceps",
+      "tip": {
+        "x": 368,
+        "y": 253
+      }
+    },
+    {
+      "bbox": {
+        "height": 146,
+        "width": 142,
+        "x": 510,
+        "y": 94
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 580,
+        "y": 168
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video53_00071925.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

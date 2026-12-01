@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 264,
+        "width": 377,
+        "x": 93,
+        "y": 36
+      },
+      "label": "electrocautery",
+      "tip": {
+        "x": 423,
+        "y": 284
+      }
+    },
+    {
+      "bbox": {
+        "height": 252,
+        "width": 291,
+        "x": 307,
+        "y": 102
+      },
+      "label": "specimen bag",
+      "tip": {
+        "x": 515,
+        "y": 264
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video63_00076625.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

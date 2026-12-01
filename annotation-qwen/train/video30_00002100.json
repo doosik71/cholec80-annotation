@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 86,
+        "width": 166,
+        "x": 239,
+        "y": 364
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 352,
+        "y": 420
+      }
+    },
+    {
+      "bbox": {
+        "height": 80,
+        "width": 236,
+        "x": 298,
+        "y": 32
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 383,
+        "y": 76
+      }
+    },
+    {
+      "bbox": {
+        "height": 123,
+        "width": 181,
+        "x": 453,
+        "y": 171
+      },
+      "label": "bipolar forceps",
+      "tip": {
+        "x": 552,
+        "y": 234
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video30_00002100.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

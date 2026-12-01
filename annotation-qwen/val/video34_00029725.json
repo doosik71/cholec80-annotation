@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 131,
+        "width": 303,
+        "x": 0,
+        "y": 169
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 205,
+        "y": 217
+      }
+    },
+    {
+      "bbox": {
+        "height": 241,
+        "width": 273,
+        "x": 135,
+        "y": 59
+      },
+      "label": "specimen bag",
+      "tip": {
+        "x": 255,
+        "y": 217
+      }
+    },
+    {
+      "bbox": {
+        "height": 72,
+        "width": 327,
+        "x": 408,
+        "y": 252
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 577,
+        "y": 282
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video34_00029725.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

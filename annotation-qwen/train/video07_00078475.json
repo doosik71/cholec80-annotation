@@ -1,0 +1,48 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 117,
+        "width": 269,
+        "x": 0,
+        "y": 255
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 205,
+        "y": 346
+      }
+    },
+    {
+      "bbox": {
+        "height": 50,
+        "width": 358,
+        "x": 377,
+        "y": 114
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 580,
+        "y": 133
+      }
+    },
+    {
+      "bbox": {
+        "height": 79,
+        "width": 151,
+        "x": 584,
+        "y": 217
+      },
+      "label": "hook/electrocautery",
+      "tip": {
+        "x": 660,
+        "y": 255
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video07_00078475.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

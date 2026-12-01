@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 144,
+        "width": 320,
+        "x": 76,
+        "y": 111
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 352,
+        "y": 234
+      }
+    },
+    {
+      "bbox": {
+        "height": 172,
+        "width": 289,
+        "x": 421,
+        "y": 248
+      },
+      "label": "hook/electrocautery",
+      "tip": {
+        "x": 498,
+        "y": 324
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video16_00019700.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}

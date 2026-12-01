@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 161,
+        "width": 390,
+        "x": 89,
+        "y": 287
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 425,
+        "y": 316
+      }
+    },
+    {
+      "bbox": {
+        "height": 118,
+        "width": 204,
+        "x": 475,
+        "y": 140
+      },
+      "label": "irrigator",
+      "tip": {
+        "x": 552,
+        "y": 205
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video79_00010475.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "source": "qwen",
+  "width": 736
+}
