@@ -2,31 +2,34 @@
   "annotations": [
     {
       "bbox": {
-        "height": 124,
-        "width": 179,
+        "height": 130,
+        "width": 180,
         "x": 86,
-        "y": 173
+        "y": 170
       },
+      "label": "grasper",
       "tip": {
-        "x": 264,
-        "y": 291
+        "x": 262,
+        "y": 296
       }
     },
     {
       "bbox": {
-        "height": 156,
-        "width": 243,
-        "x": 428,
-        "y": 138
+        "height": 154,
+        "width": 242,
+        "x": 429,
+        "y": 139
       },
+      "label": "grasper",
       "tip": {
-        "x": 430,
-        "y": 287
+        "x": 433,
+        "y": 290
       }
     }
   ],
   "height": 480,
   "image": "video54_00000175.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }

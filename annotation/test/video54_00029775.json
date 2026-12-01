@@ -3,42 +3,33 @@
     {
       "bbox": {
         "height": 76,
-        "width": 125,
-        "x": 172,
+        "width": 124,
+        "x": 176,
         "y": 34
       },
+      "label": "grasper",
       "tip": {
         "x": 296,
-        "y": 108
+        "y": 106
       }
     },
     {
       "bbox": {
-        "height": 38,
-        "width": 50,
-        "x": 173,
-        "y": 35
-      },
-      "tip": {
-        "x": 219,
-        "y": 70
-      }
-    },
-    {
-      "bbox": {
-        "height": 55,
-        "width": 143,
-        "x": 539,
+        "height": 57,
+        "width": 153,
+        "x": 528,
         "y": 247
       },
+      "label": "hook",
       "tip": {
-        "x": 540,
-        "y": 281
+        "x": 531,
+        "y": 282
       }
     }
   ],
   "height": 480,
   "image": "video54_00029775.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }

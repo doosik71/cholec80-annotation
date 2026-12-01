@@ -2,43 +2,47 @@
   "annotations": [
     {
       "bbox": {
-        "height": 247,
-        "width": 340,
+        "height": 123,
+        "width": 276,
         "x": 86,
-        "y": 33
+        "y": 167
       },
+      "label": "grasper",
       "tip": {
-        "x": 385,
-        "y": 183
+        "x": 358,
+        "y": 276
       }
     },
     {
       "bbox": {
-        "height": 186,
+        "height": 190,
         "width": 186,
-        "x": 238,
-        "y": 34
+        "x": 237,
+        "y": 35
       },
+      "label": "grasper",
       "tip": {
-        "x": 242,
-        "y": 216
+        "x": 240,
+        "y": 222
       }
     },
     {
       "bbox": {
         "height": 165,
-        "width": 310,
-        "x": 369,
-        "y": 152
+        "width": 313,
+        "x": 364,
+        "y": 153
       },
+      "label": "irrigator",
       "tip": {
-        "x": 370,
-        "y": 307
+        "x": 368,
+        "y": 303
       }
     }
   ],
   "height": 480,
   "image": "video52_00045850.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }
