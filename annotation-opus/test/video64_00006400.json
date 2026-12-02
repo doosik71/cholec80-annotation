@@ -1,0 +1,35 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 224,
+        "width": 466,
+        "x": 16,
+        "y": 84
+      },
+      "label": "grasper",
+      "tip": {
+        "x": 476,
+        "y": 298
+      }
+    },
+    {
+      "bbox": {
+        "height": 128,
+        "width": 241,
+        "x": 494,
+        "y": 182
+      },
+      "label": "hook",
+      "tip": {
+        "x": 498,
+        "y": 290
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video64_00006400.png",
+  "model": "claude-opus-5-5",
+  "source": "opus",
+  "width": 736
+}

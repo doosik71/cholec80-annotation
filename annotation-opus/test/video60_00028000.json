@@ -1,0 +1,52 @@
+{
+  "annotations": [
+    {
+      "bbox": {
+        "height": 288,
+        "width": 209,
+        "x": 318,
+        "y": 104
+      },
+      "label": "scissors",
+      "tip": {
+        "x": 322,
+        "y": 308
+      },
+      "tip2": {
+        "x": 336,
+        "y": 390
+      }
+    },
+    {
+      "bbox": {
+        "height": 103,
+        "width": 211,
+        "x": 446,
+        "y": 334
+      },
+      "label": "hook",
+      "tip": {
+        "x": 449,
+        "y": 392
+      }
+    },
+    {
+      "bbox": {
+        "height": 20,
+        "width": 56,
+        "x": 618,
+        "y": 315
+      },
+      "label": "other",
+      "tip": {
+        "x": 620,
+        "y": 325
+      }
+    }
+  ],
+  "height": 480,
+  "image": "video60_00028000.png",
+  "model": "claude-opus-5-5",
+  "source": "opus",
+  "width": 736
+}
