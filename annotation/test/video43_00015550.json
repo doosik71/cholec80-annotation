@@ -3,30 +3,33 @@
     {
       "bbox": {
         "height": 172,
-        "width": 254,
-        "x": 428,
-        "y": 81
+        "width": 255,
+        "x": 426,
+        "y": 80
       },
+      "label": "bipolar",
       "tip": {
-        "x": 430,
-        "y": 246
+        "x": 429,
+        "y": 247
       }
     },
     {
       "bbox": {
-        "height": 65,
-        "width": 72,
-        "x": 487,
+        "height": 68,
+        "width": 79,
+        "x": 483,
         "y": 34
       },
+      "label": "grasper",
       "tip": {
-        "x": 547,
-        "y": 94
+        "x": 530,
+        "y": 98
       }
     }
   ],
   "height": 480,
   "image": "video43_00015550.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }

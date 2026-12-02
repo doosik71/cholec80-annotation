@@ -2,19 +2,25 @@
   "annotations": [
     {
       "bbox": {
-        "height": 80,
-        "width": 267,
-        "x": 46,
-        "y": 263
+        "height": 81,
+        "width": 261,
+        "x": 50,
+        "y": 262
       },
+      "label": "grasper",
       "tip": {
-        "x": 311,
-        "y": 281
+        "x": 308,
+        "y": 282
+      },
+      "tip2": {
+        "x": 290,
+        "y": 328
       }
     }
   ],
   "height": 480,
   "image": "video61_00009650.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }
