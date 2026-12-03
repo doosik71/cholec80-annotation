@@ -2,31 +2,42 @@
   "annotations": [
     {
       "bbox": {
-        "height": 184,
-        "width": 268,
-        "x": 181,
-        "y": 261
+        "height": 205,
+        "width": 327,
+        "x": 168,
+        "y": 241
       },
+      "label": "bipolar",
       "tip": {
-        "x": 442,
-        "y": 267
+        "x": 494,
+        "y": 245
+      },
+      "tip2": {
+        "x": 479,
+        "y": 312
       }
     },
     {
       "bbox": {
-        "height": 103,
-        "width": 165,
-        "x": 354,
-        "y": 35
+        "height": 99,
+        "width": 175,
+        "x": 353,
+        "y": 36
       },
+      "label": "grasper",
       "tip": {
+        "x": 399,
+        "y": 134
+      },
+      "tip2": {
         "x": 355,
-        "y": 98
+        "y": 100
       }
     }
   ],
+  "edited_at": "2026-12-03T16:12:06+09:00",
   "height": 480,
   "image": "video49_00033850.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }

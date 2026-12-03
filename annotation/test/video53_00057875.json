@@ -2,19 +2,38 @@
   "annotations": [
     {
       "bbox": {
-        "height": 98,
-        "width": 136,
-        "x": 138,
-        "y": 38
+        "height": 96,
+        "width": 138,
+        "x": 137,
+        "y": 43
       },
+      "label": "grasper",
       "tip": {
-        "x": 273,
-        "y": 39
+        "x": 272,
+        "y": 43
+      },
+      "tip2": {
+        "x": 272,
+        "y": 115
+      }
+    },
+    {
+      "bbox": {
+        "height": 40,
+        "width": 46,
+        "x": 359,
+        "y": 34
+      },
+      "label": "hook",
+      "tip": {
+        "x": 368,
+        "y": 72
       }
     }
   ],
+  "edited_at": "2026-12-03T17:54:17+09:00",
   "height": 480,
   "image": "video53_00057875.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }
