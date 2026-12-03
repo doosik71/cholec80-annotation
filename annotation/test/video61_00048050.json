@@ -2,19 +2,21 @@
   "annotations": [
     {
       "bbox": {
-        "height": 138,
-        "width": 252,
-        "x": 461,
-        "y": 49
+        "height": 139,
+        "width": 272,
+        "x": 441,
+        "y": 47
       },
+      "label": "hook",
       "tip": {
-        "x": 463,
-        "y": 171
+        "x": 444,
+        "y": 180
       }
     }
   ],
   "height": 480,
   "image": "video61_00048050.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }

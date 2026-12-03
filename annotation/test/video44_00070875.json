@@ -2,43 +2,38 @@
   "annotations": [
     {
       "bbox": {
-        "height": 167,
-        "width": 305,
+        "height": 163,
+        "width": 320,
         "x": 0,
-        "y": 173
+        "y": 172
       },
+      "label": "grasper",
       "tip": {
-        "x": 299,
+        "x": 319,
         "y": 315
+      },
+      "tip2": {
+        "x": 293,
+        "y": 334
       }
     },
     {
       "bbox": {
-        "height": 135,
-        "width": 370,
-        "x": 152,
-        "y": 35
+        "height": 138,
+        "width": 388,
+        "x": 142,
+        "y": 34
       },
+      "label": "grasper",
       "tip": {
-        "x": 156,
-        "y": 166
-      }
-    },
-    {
-      "bbox": {
-        "height": 196,
-        "width": 121,
-        "x": 583,
-        "y": 248
-      },
-      "tip": {
-        "x": 590,
-        "y": 252
+        "x": 145,
+        "y": 169
       }
     }
   ],
+  "edited_at": "2026-12-03T11:28:24+09:00",
   "height": 480,
   "image": "video44_00070875.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }

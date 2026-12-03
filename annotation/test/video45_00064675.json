@@ -2,43 +2,38 @@
   "annotations": [
     {
       "bbox": {
-        "height": 77,
-        "width": 95,
-        "x": 120,
-        "y": 205
+        "height": 79,
+        "width": 93,
+        "x": 122,
+        "y": 203
       },
+      "label": "irrigator",
       "tip": {
-        "x": 213,
-        "y": 262
+        "x": 212,
+        "y": 265
       }
     },
     {
       "bbox": {
-        "height": 175,
-        "width": 269,
-        "x": 300,
-        "y": 78
+        "height": 221,
+        "width": 279,
+        "x": 291,
+        "y": 32
       },
+      "label": "bipolar",
       "tip": {
-        "x": 302,
-        "y": 244
-      }
-    },
-    {
-      "bbox": {
-        "height": 86,
-        "width": 144,
-        "x": 349,
-        "y": 34
+        "x": 301,
+        "y": 243
       },
-      "tip": {
-        "x": 352,
-        "y": 106
+      "tip2": {
+        "x": 291,
+        "y": 153
       }
     }
   ],
+  "edited_at": "2026-12-03T14:09:05+09:00",
   "height": 480,
   "image": "video45_00064675.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }
