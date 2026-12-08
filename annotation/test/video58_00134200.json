@@ -2,19 +2,25 @@
   "annotations": [
     {
       "bbox": {
-        "height": 255,
-        "width": 427,
+        "height": 259,
+        "width": 431,
         "x": 18,
-        "y": 179
+        "y": 180
       },
+      "label": "grasper",
       "tip": {
-        "x": 436,
-        "y": 185
+        "x": 448,
+        "y": 240
+      },
+      "tip2": {
+        "x": 443,
+        "y": 183
       }
     }
   ],
+  "edited_at": "2026-12-08T13:34:40+09:00",
   "height": 480,
   "image": "video58_00134200.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }
