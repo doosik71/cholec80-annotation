@@ -2,19 +2,21 @@
   "annotations": [
     {
       "bbox": {
-        "height": 91,
-        "width": 144,
+        "height": 98,
+        "width": 143,
         "x": 541,
-        "y": 122
+        "y": 118
       },
+      "label": "irrigator",
       "tip": {
-        "x": 543,
-        "y": 178
+        "x": 547,
+        "y": 170
       }
     }
   ],
   "height": 480,
   "image": "video63_00072975.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }
