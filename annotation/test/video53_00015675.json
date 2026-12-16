@@ -2,31 +2,34 @@
   "annotations": [
     {
       "bbox": {
-        "height": 55,
-        "width": 113,
-        "x": 113,
-        "y": 244
+        "height": 58,
+        "width": 114,
+        "x": 112,
+        "y": 240
       },
+      "label": "grasper",
       "tip": {
-        "x": 224,
-        "y": 266
+        "x": 222,
+        "y": 262
       }
     },
     {
       "bbox": {
-        "height": 201,
-        "width": 195,
-        "x": 431,
-        "y": 52
+        "height": 204,
+        "width": 199,
+        "x": 429,
+        "y": 50
       },
+      "label": "irrigator",
       "tip": {
-        "x": 436,
-        "y": 247
+        "x": 435,
+        "y": 249
       }
     }
   ],
+  "edited_at": "2026-12-16T14:45:21+09:00",
   "height": 480,
   "image": "video53_00015675.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }
