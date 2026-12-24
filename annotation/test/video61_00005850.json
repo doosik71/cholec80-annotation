@@ -3,18 +3,20 @@
     {
       "bbox": {
         "height": 76,
-        "width": 98,
-        "x": 340,
-        "y": 35
+        "width": 112,
+        "x": 334,
+        "y": 34
       },
+      "label": "grasper",
       "tip": {
-        "x": 341,
-        "y": 108
+        "x": 338,
+        "y": 106
       }
     }
   ],
   "height": 480,
   "image": "video61_00005850.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "model": "claude-opus-5-5",
+  "source": "opus",
   "width": 736
 }

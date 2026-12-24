@@ -3,42 +3,50 @@
     {
       "bbox": {
         "height": 68,
-        "width": 172,
-        "x": 50,
-        "y": 211
+        "width": 170,
+        "x": 52,
+        "y": 212
       },
+      "label": "grasper",
       "tip": {
-        "x": 221,
-        "y": 230
+        "x": 220,
+        "y": 226
       }
     },
     {
       "bbox": {
-        "height": 30,
-        "width": 159,
-        "x": 394,
-        "y": 417
+        "height": 60,
+        "width": 184,
+        "x": 390,
+        "y": 386
       },
+      "label": "hook",
       "tip": {
-        "x": 395,
-        "y": 429
+        "x": 414,
+        "y": 386
       }
     },
     {
       "bbox": {
-        "height": 298,
-        "width": 247,
-        "x": 434,
-        "y": 36
+        "height": 301,
+        "width": 257,
+        "x": 430,
+        "y": 35
       },
+      "label": "scissors",
       "tip": {
-        "x": 475,
-        "y": 333
+        "x": 432,
+        "y": 214
+      },
+      "tip2": {
+        "x": 471,
+        "y": 335
       }
     }
   ],
+  "edited_at": "2026-12-24T15:31:19+09:00",
   "height": 480,
   "image": "video61_00061450.png",
-  "source": "standalone/yolov8stooltip/data/model/cholec80/model.pt",
+  "source": "manual",
   "width": 736
 }
